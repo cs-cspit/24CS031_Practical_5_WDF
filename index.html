@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Students & Events Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Theme Toggle -->
+  <button id="themeToggle">Switch to Dark</button>
+
+  <h2>Students List</h2>
+  <div id="students"></div>
+
+  <h2>Events List</h2>
+  <div id="events"></div>
+
+  <h3>Pagination Example (Students)</h3>
+  <div id="paginated"></div>
+  <div class="pagination" id="pagination"></div>
+
+  <h3>Country → State Dropdown</h3>
+  <label for="country">Country:</label>
+  <select id="country">
+    <option value="">Select Country</option>
+  </select>
+  <label for="state">State:</label>
+  <select id="state">
+    <option value="">Select State</option>
+  </select>
+
+  <h3>CAPTCHA</h3>
+  <canvas id="captchaCanvas" width="150" height="50"></canvas><br>
+  <input type="text" id="captchaInput" placeholder="Enter Captcha">
+  <button class="btn-submit" id="captchaSubmit">Submit</button>
+  <p id="captchaResult"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
